@@ -2,13 +2,13 @@
 - Heavy Flavours
 - Scale Variations
   - dynamic scale in F2charm
+- TMC
 - FNS
   - go beyond 3 flavours
   - DampingFONLL
   - MaxNfPdf
 - Heavy Quark Mass Scheme
 - IntrinsicCharm
-- TMC
 - polarization
 - charged current (W+/-)
 - QED corrections (electroweak)
