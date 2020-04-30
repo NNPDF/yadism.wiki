@@ -1,5 +1,13 @@
 - [ ] in `Runner.__init__`: collect `default_args` in dictionaries (e.g. one for `eko` stuffs, interpolator-alpha_s-..., one for DIS theory parameters, pto-xiF-xiR-...)
 - [ ] more metadata in benchmarks' logs
 
+### Benchmark Suite
+- [ ] add options to benchmark (with a local plugin `conftest.py`) to [silence warnings](https://docs.pytest.org/en/latest/warnings.html#pytest-mark-filterwarnings) from `quad`
+  - so if we are not interested in the full warning report we can just focus on the new ones and silence the known ones
+  - put a hard-coded list where to register warnings to be silenced
+- [ ] add chance to rerun only failing benchmarks (see [docs](https://docs.pytest.org/en/latest/cache.html)) (only for local use)
+- [ ] make a scratch area: uniquely identified by an increasing id
+  - id are printed once stuffs are inserted in the table, user responsibility to manage ids
+
 ## Done
 - [x] 7/9 points ScaleVariations in the benchmark
