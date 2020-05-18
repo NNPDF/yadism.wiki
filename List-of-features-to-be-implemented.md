@@ -2,7 +2,7 @@
 - Heavy Flavours
 - Scale Variations
   - dynamic scale in F2charm
-- TMC
+- [x] TMC
 - FNS
   - go beyond 3 flavours
   - DampingFONLL
