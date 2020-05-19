@@ -2,22 +2,29 @@ Mainly used for docs *ToDo*
 
 ## ToDo
 - coefficient functions references
+- heavy flavours
+  - theory, main
 - scale variations
-  - implementation (ESF)
-  - references
-  - theory
+  - implementation (ESF), docstrings 
+  - references, docstrings 
+  - theory, main
 - TMC
-  - implementation
-  - references
-  - theory
+  - implementation, docstrings 
+  - references, docstrings 
+  - theory, main
 - convolution
-  - theory (convolution -> integration conversion, distributions description)
+  - theory (convolution -> integration conversion, distributions description), main
+- interpolation
+  - very brief description (lagrange in logx) and eko reference, main
+  - interpolation in dis and comparison with other tools (apfel & lhapdf), main
 - Package Structure
-  - ESF
-  - ESFResult
-  - StructureFunction
-  - Output
-  - Runner
+  - overall description, main
+  - brief summary of each class (or group of classes), main
+  - ESF, docstrings
+  - ESFResult, docstrings 
+  - StructureFunction, docstrings 
+  - Output, docstrings 
+  - Runner, docstrings 
 
 ### Refactor
 Currently the docs are full of cut&pasted elements (in particular the docstring in the code), so it would be great to find a comfortable way to factorize instead of repeating (DRY).
