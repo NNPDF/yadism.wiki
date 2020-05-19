@@ -10,6 +10,8 @@ Mainly used for docs *ToDo*
   - implementation
   - references
   - theory
+- convolution
+  - theory (convolution -> integration conversion, distributions description)
 - Package Structure
   - ESF
   - ESFResult
