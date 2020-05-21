@@ -1,5 +1,13 @@
 Mainly used for docs *ToDo*
 
+## Plan
+
+Structure of the docs:
+
+- Introduction, informations and general descriptions
+- docstrings
+- tutorials
+
 ## ToDo
 - [x] coefficient functions references
 - [ ] heavy flavours
