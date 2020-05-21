@@ -7,6 +7,9 @@ Structure of the docs:
 - Introduction, informations and general descriptions
 - docstrings
 - tutorials
+- dev guides
+  - how to use the benchmark tools
+  - whatever we spend enough time to implement
 
 ## ToDo
 - [x] coefficient functions references
