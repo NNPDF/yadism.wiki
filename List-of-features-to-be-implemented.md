@@ -7,6 +7,7 @@
   - go beyond 3 flavours
   - DampingFONLL
   - MaxNfPdf
+- F2total
 - Heavy Quark Mass Scheme
 - IntrinsicCharm
 - polarization
