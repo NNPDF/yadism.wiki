@@ -1,0 +1,7 @@
+# The file at top level are really high priority with respect to the subfolders
+_: 100000
+# Some common files to be sorted before
+Home.md: 1000
+ToDo.md: 900
+List-of-features-to-be-implemented.md: 800
+Docs.md: 700
