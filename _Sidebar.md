@@ -3,6 +3,6 @@
 - [List of features to be implemented](./List-of-features-to-be-implemented)
 - [Docs](./Docs)
 - apfel-bugs
-  - [2020 05 28 F2light FFNS VFNS diff kink](./apfel-bugs/2020-05-28-F2light-FFNS-VFNS-diff-kink)
-  - [2020 05 28 alphas FNS](./apfel-bugs/2020-05-28-alphas-FNS)
-  - [2020 05 28 F2charm FFNS4 low Q2 non zero](./apfel-bugs/2020-05-28-F2charm-FFNS4-low-Q2-non-zero)
+  - [2020 05 28 F2light FFNS VFNS diff kink](./2020-05-28-F2light-FFNS-VFNS-diff-kink)
+  - [2020 05 28 alphas FNS](./2020-05-28-alphas-FNS)
+  - [2020 05 28 F2charm FFNS4 low Q2 non zero](./2020-05-28-F2charm-FFNS4-low-Q2-non-zero)
