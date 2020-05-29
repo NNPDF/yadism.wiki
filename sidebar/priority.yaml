@@ -5,3 +5,5 @@ Home.md: 1000
 ToDo.md: 900
 List-of-features-to-be-implemented.md: 800
 Docs.md: 700
+# Subfolders priority
+resources: 100
