@@ -1,3 +1,3 @@
-- [Home](./Home.md)
-- [Docs](./Docs.md)
+- [Home](./Home)
+- [Docs](./Docs)
 - ...
