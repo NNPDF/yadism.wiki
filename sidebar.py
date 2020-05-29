@@ -65,19 +65,19 @@ def sort_file_hierarchy(d, priority_rules):
     return new_d
 
 
-def dump_file_hierarchy(fh, level=0, *, exclude=[]):
+def dump_file_hierarchy(fh, sidebar_file, level=0, *, exclude=[]):
     for name, content in fh.items():
         if name == "_":
             for entry in content:
                 if entry.name in exclude:
                     continue
-                print("  " * level + rel_path_to_entry(entry))
+                sidebar_file.write("  " * level + rel_path_to_entry(entry) + "\n")
         else:
             if name in exclude:
                 continue
 
-            print("  " * level + f"- {name}")
-            dump_file_hierarchy(content, level + 1)
+            sidebar_file.write("  " * level + f"- {name}\n")
+            dump_file_hierarchy(content, sidebar_file, level + 1)
 
 
 if __name__ == "__main__":
@@ -91,4 +91,5 @@ if __name__ == "__main__":
 
     with open(here / "sidebar" / "exclude.yaml") as f:
         exclude = yaml.safe_load(f)
-    dump_file_hierarchy(d, exclude=exclude)
+    with open(here / "_Sidebar.md", "w") as f:
+        dump_file_hierarchy(d, f, exclude=exclude)

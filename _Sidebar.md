@@ -1,3 +1,8 @@
-- [Home](./Home)
-- [Docs](./Docs)
-- ...
+- [Home](./Home.md)
+- [ToDo](./ToDo.md)
+- [List of features to be implemented](./List-of-features-to-be-implemented.md)
+- [Docs](./Docs.md)
+- apfel-bugs
+  - [2020 05 28 F2light FFNS VFNS diff kink](./apfel-bugs/2020-05-28-F2light-FFNS-VFNS-diff-kink.md)
+  - [2020 05 28 alphas FNS](./apfel-bugs/2020-05-28-alphas-FNS.md)
+  - [2020 05 28 F2charm FFNS4 low Q2 non zero](./apfel-bugs/2020-05-28-F2charm-FFNS4-low-Q2-non-zero.md)
