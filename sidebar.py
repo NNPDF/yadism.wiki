@@ -36,7 +36,7 @@ def rel_path_to_entry(rel_path):
     """
     name = rel_path.name
     stem = rel_path.stem.replace("-", " ")
-    url = f"./{rel_path}"
+    url = f"./{rel_path.parent / rel_path.stem}"
 
     return f"- [{stem}]({url})"
 
