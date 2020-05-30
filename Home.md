@@ -8,3 +8,14 @@ For example for this repo just do:
 git clone git@github.com:N3PDF/dis.wiki.git
 ```
 Awesome!
+
+## Sidebar commit hook
+In order to be sure that the sidebar is always compiled add a pre-commit hook to
+the `.git` repo running the following commands in repo root:
+
+```shell
+echo '#!/bin/sh\npython3 sidebar.py' > pre-commit
+chmod 775 pre-commit
+mv pre-commit .git/hooks/
+```
+
