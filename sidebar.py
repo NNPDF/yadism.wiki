@@ -82,7 +82,7 @@ def dump_file_hierarchy(fh, sidebar_file, level=0, *, exclude=[]):
 
 
 if __name__ == "__main__":
-    here = pathlib.Path(".").resolve()
+    here = pathlib.Path(__file__).resolve().parent
     d = collect_files_hierarchy(here)
 
     with open(here / "sidebar" / "priority.yaml") as f:
