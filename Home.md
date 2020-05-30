@@ -9,12 +9,19 @@ git clone git@github.com:N3PDF/dis.wiki.git
 ```
 Awesome!
 
-## Sidebar commit hook
+## Manage sidebar
+
+### Change priority
+Modify the `sidebar/priority.yaml` file, valid keys are names of files (only the
+base name, stripping any subdirectory) or folders (only the folder, not the
+path), values are numbers, the higher it will be the sooner it will appear.
+
+### Sidebar commit hook
 In order to be sure that the sidebar is always compiled add a pre-commit hook to
 the `.git` repo running the following commands in repo root:
 
 ```shell
-echo '#!/bin/sh\npython3 sidebar.py' > pre-commit
+echo '#!/bin/sh\npython3 sidebar.py\ngit add _Sidebar.md' > pre-commit
 chmod 775 pre-commit
 mv pre-commit .git/hooks/
 ```
