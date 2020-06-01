@@ -1,4 +1,8 @@
-Welcome to the dis wiki!
+Welcome to the yadism wiki!
+
+This wiki is mainly used for development purposes, so it is a place where members
+of development team should look into for instructions, and where storing records
+about known bugs in codes we are benchmarking against.
 
 ## Local wiki
 It's fine to edit the wiki locally instead that from the web interface. In order
