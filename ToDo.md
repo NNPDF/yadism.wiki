@@ -1,7 +1,14 @@
+## Misc
+
 - [ ] in `Runner.__init__`: collect `default_args` in dictionaries (e.g. one for `eko` stuffs, interpolator-alpha_s-..., one for DIS theory parameters, pto-xiF-xiR-...)
 - [ ] more metadata in benchmarks' logs
 
-### Benchmark Suite
+## Project management
+
+- [ ] update wiki with test description and other useful things for develoment
+
+## Benchmark Suite
+
 - [ ] add options to benchmark (with a local plugin `conftest.py`) to [silence warnings](https://docs.pytest.org/en/latest/warnings.html#pytest-mark-filterwarnings) from `quad`
   - so if we are not interested in the full warning report we can just focus on the new ones and silence the known ones
   - put a hard-coded list where to register warnings to be silenced
