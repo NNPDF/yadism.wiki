@@ -6,6 +6,7 @@
 ## Project management
 
 - [ ] update wiki with test description and other useful things for develoment
+- [ ] restrict Codecov coverage comparison on "feature/*" or "release/*" branches only (otherways it will always fail simply because *benchmarks* workflow it's not running on the other branches)
 
 ## Benchmark Suite
 
