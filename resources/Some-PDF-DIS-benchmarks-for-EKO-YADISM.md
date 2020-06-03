@@ -18,4 +18,4 @@ in particular in Appendix B we compare FONLL-A in the CC case with a reference i
 
 https://arxiv.org/pdf/1405.1067.pdf
 
-and in Table II.6 you have the numbers with APFEL. 
+and in Table II.6 you have the numbers with APFEL.
