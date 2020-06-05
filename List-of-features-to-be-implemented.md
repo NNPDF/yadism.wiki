@@ -21,6 +21,7 @@
   - Z propagator corrections
   - projectile
   - target
+  - maybe add `sigma_red = F_2 -y^2/(1+(1-y)^2) F_L` as this is (I think) done by experimentalists (see https://arxiv.org/abs/1804.01019)
 
 ## to be understood
 from the theory dictionary:
