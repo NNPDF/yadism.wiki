@@ -59,3 +59,4 @@ Theory 99:
  'EScaleVar': 1,
  '_modify_time': '2020-05-28 16:55:02.164765'}
 ```
+might be related to https://github.com/scarrazza/apfel/issues/22
