@@ -4,10 +4,10 @@
   - dynamic scale in F2charm
 - [x] TMC
 - FNS
-  - go beyond 3 flavours
+  - [x] go beyond 3 flavours
   - DampingFONLL
   - MaxNfPdf
-- F2total
+- [x] F2total
 - Heavy Quark Mass Scheme
 - IntrinsicCharm
 - polarization
