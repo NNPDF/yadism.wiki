@@ -1,7 +1,12 @@
 ## Misc
 
+- [ ] Finish FONLL-A implementation and benchmark with our current APFEL
+- [ ] Patch eko to include beta_1 and revert APFEL
+- [ ] update regression test
+- [ ] Make ObservableName class for properly storing "F2light" like objects
 - [ ] in `Runner.__init__`: collect `default_args` in dictionaries (e.g. one for `eko` stuffs, interpolator-alpha_s-..., one for DIS theory parameters, pto-xiF-xiR-...)
 - [ ] more metadata in benchmarks' logs
+
 
 ## Project management
 
