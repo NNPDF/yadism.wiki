@@ -1,6 +1,5 @@
 ## Misc
 
-- [ ] Finish FONLL-A implementation and benchmark with our current APFEL
 - [ ] Patch eko to include beta_1 and revert APFEL
 - [ ] update regression test
 - [ ] Make ObservableName class for properly storing "F2light" like objects
@@ -24,3 +23,4 @@
 
 ## Done
 - [x] 7/9 points ScaleVariations in the benchmark
+- [x] Finish FONLL-A implementation and benchmark with our current APFEL
