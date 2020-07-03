@@ -21,6 +21,10 @@
 - [ ] make a scratch area: uniquely identified by an increasing id
   - id are printed once stuffs are inserted in the table, user responsibility to manage ids
 
+## Advertisement
+
+- [ ] interesting high dimensional plots: https://plotly.com/python/scientific-charts/ (maybe for db or other kinds of visualization test-related)
+
 ## Done
 - [x] 7/9 points ScaleVariations in the benchmark
 - [x] Finish FONLL-A implementation and benchmark with our current APFEL
