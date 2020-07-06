@@ -5,7 +5,7 @@
 - [x] TMC
 - FNS
   - [x] go beyond 3 flavours
-  - DampingFONLL
+  - [x] DampingFONLL
   - MaxNfPdf
 - [x] F2total
 - Heavy Quark Mass Scheme
