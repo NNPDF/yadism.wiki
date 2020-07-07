@@ -1,6 +1,6 @@
 # Features
-- Heavy Flavours
-- Scale Variations
+- [x] Heavy Flavours
+- [x] Scale Variations
   - dynamic scale in F2charm
 - [x] TMC
 - FNS
@@ -8,15 +8,15 @@
   - [x] DampingFONLL
   - MaxNfPdf
 - [x] F2total
-- Heavy Quark Mass Scheme
-- IntrinsicCharm
-- polarization
-- charged current (W+/-)
-- QED corrections (electroweak)
+- [ ] Heavy Quark Mass Scheme (Pole, MSbar)
+- [ ] IntrinsicCharm
+- [ ] polarization
+- [ ] charged current (W+/-)
+- [ ] QED corrections (electroweak)
   - do we?
   - if yes: speak with Christopher
 
-- sigma level
+- [ ] sigma level
   - maybe related to sigma (full cross section) rather than structure functions
   - Z propagator corrections
   - projectile
