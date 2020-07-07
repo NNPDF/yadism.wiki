@@ -18,8 +18,6 @@
   - so if we are not interested in the full warning report we can just focus on the new ones and silence the known ones
   - put a hard-coded list where to register warnings to be silenced
 - [ ] add chance to rerun only failing benchmarks (see [docs](https://docs.pytest.org/en/latest/cache.html)) (only for local use)
-- [ ] make a scratch area: uniquely identified by an increasing id
-  - id are printed once stuffs are inserted in the table, user responsibility to manage ids
 
 ## Advertisement
 
