@@ -8,13 +8,13 @@
   - [x] DampingFONLL
   - MaxNfPdf
 - [x] F2total
-- [ ] Heavy Quark Mass Scheme (Pole, MSbar)
-- [ ] IntrinsicCharm
-- [ ] polarization
 - [ ] charged current (W+/-)
+- [ ] Heavy Quark Mass Scheme (Pole, MSbar)
 - [ ] QED corrections (electroweak)
   - do we?
   - if yes: speak with Christopher
+- [ ] IntrinsicCharm
+- [ ] polarization
 
 - [ ] sigma level
   - maybe related to sigma (full cross section) rather than structure functions
