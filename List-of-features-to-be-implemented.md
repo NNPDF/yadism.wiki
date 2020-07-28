@@ -1,7 +1,6 @@
 # Features
 - [x] Heavy Flavours
 - [x] Scale Variations
-  - dynamic scale in F2charm
 - [x] TMC
 - [x] FNS
   - [x] go beyond 3 flavours
