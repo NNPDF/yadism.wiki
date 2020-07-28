@@ -3,10 +3,10 @@
 - [x] Scale Variations
   - dynamic scale in F2charm
 - [x] TMC
-- FNS
+- [x] FNS
   - [x] go beyond 3 flavours
   - [x] DampingFONLL
-  - MaxNfPdf
+  - [ ] MaxNfPdf
 - [x] F2total
 - [ ] charged current (W+/-)
 - [ ] Heavy Quark Mass Scheme (Pole, MSbar)
