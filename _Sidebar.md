@@ -1,8 +1,8 @@
 - [Home](./Home)
 - [ToDo](./ToDo)
 - [List of features to be implemented](./List-of-features-to-be-implemented)
-- [Docs](./Docs)
 - [Non physics features](./Non-physics-features)
+- [Docs](./Docs)
 - resources
   - [Some PDF DIS benchmarks for EKO YADISM](./Some-PDF-DIS-benchmarks-for-EKO-YADISM)
 - apfel-bugs
