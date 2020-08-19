@@ -9,7 +9,7 @@
 - [x] F2total
 - [ ] charged current (W+/-)
 - [ ] Heavy Quark Mass Scheme (Pole, MSbar)
-- [ ] QED corrections (electroweak)
+- [ ] QED corrections (electroweak) - see https://github.com/N3PDF/yadism/issues/74
   - do we?
   - if yes: speak with Christopher
 - [ ] IntrinsicCharm
