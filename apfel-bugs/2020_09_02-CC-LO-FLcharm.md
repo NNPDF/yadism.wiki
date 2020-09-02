@@ -48,4 +48,4 @@ comparing for theory=289 and obs=1 ...
 --------------------------------------------------------------------
 ```
 
-![plot Q2 to rel. error](Figure_1.png)
+![plot Q2 to rel. error](apfel-bugs/Figure_1.png)
