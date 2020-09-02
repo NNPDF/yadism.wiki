@@ -49,3 +49,39 @@ comparing for theory=289 and obs=1 ...
 ```
 
 ![plot Q2 to rel. error](apfel-bugs/Figure_1.png)
+
+## Answer (likely)
+
+Since APFEL is doing a linear interpolation in the logarithm of `Q2` (or better of `xi`, but `log(xi)` it's proportional to `log(Q2)`) there is an expected quadratic error in `log(Q2)` with respect to the exact thing (that is the one computed by yadism), and this would explain the discrepancy.
+
+*Note*: we also had a pre-existing suspect on a possible interpolation going before finding it in the code, because the order of magnitude of the error was consistent with the other errors due to other interpolations made by APFEL
+
+APFEL: `src/DIS/ComputeDISOperators.f`
+
+```fortran
+*
+*     Find "ixi" such that "xigrid(ixi)" < "xi" < "xigrid(ixi+1)"
+*
+*     Renormalization scale
+*
+      muR = dsqrt(krenQ) * Q
+*
+      do ihq=4,6
+         ixi(ihq) = 0
+         M2(ihq) = HeavyQuarkMass(ihq,muR)**2
+         xi(ihq) = Q2 / M2(ihq)
+         if(xi(ihq).le.xigrid(xistep))then
+            ixi(ihq) = 0
+         elseif(xi(ihq).ge.xigrid(nxi))then
+            ixi(ihq) = nxir
+         else
+            diff(1) = xi(ihq) - xigrid(1)
+            do i=2,nxir
+               diff(i) = xi(ihq) - xigrid(i*xistep)
+               sgn = diff(i-1) * diff(i)
+               if(sgn.lt.0.d0)then
+                  ixi(ihq) = i - 1
+               endif
+            enddo
+         endif
+```
