@@ -78,7 +78,7 @@ def dump_file_hierarchy(fh, sidebar_file, level=0, *, exclude=[]):
                 continue
 
             sidebar_file.write("  " * level + f"- {name}\n")
-            dump_file_hierarchy(content, sidebar_file, level + 1)
+            dump_file_hierarchy(content, sidebar_file, level + 1, exclude=exclude)
 
 
 if __name__ == "__main__":

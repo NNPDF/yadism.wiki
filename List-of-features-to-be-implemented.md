@@ -1,22 +1,21 @@
 # Features
-- Heavy Flavours
-- Scale Variations
-  - dynamic scale in F2charm
+- [x] Heavy Flavours
+- [x] Scale Variations
 - [x] TMC
-- FNS
-  - go beyond 3 flavours
-  - DampingFONLL
-  - MaxNfPdf
-- F2total
-- Heavy Quark Mass Scheme
-- IntrinsicCharm
-- polarization
-- charged current (W+/-)
-- QED corrections (electroweak)
+- [x] FNS
+  - [x] go beyond 3 flavours
+  - [x] DampingFONLL
+  - [ ] MaxNfPdf
+- [x] F2total
+- [ ] charged current (W+/-)
+- [ ] Heavy Quark Mass Scheme (Pole, MSbar)
+- [ ] QED corrections (electroweak) - see https://github.com/N3PDF/yadism/issues/74
   - do we?
   - if yes: speak with Christopher
+- [ ] IntrinsicCharm
+- [ ] polarization
 
-- sigma level
+- [ ] sigma level
   - maybe related to sigma (full cross section) rather than structure functions
   - Z propagator corrections
   - projectile

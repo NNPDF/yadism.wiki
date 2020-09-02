@@ -156,3 +156,4 @@ Theory for 32
  'EScaleVar': 1,
  '_modify_time': '2020-05-28 16:55:04.920883'}
 ```
+might be related to https://github.com/scarrazza/apfel/issues/22
