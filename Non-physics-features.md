@@ -1,8 +1,14 @@
 # Benchmarks
 
+- [ ] fix & improve `navigator`
+- [ ] upgrade benchmark for not rerunning APFEL each and every time with `sandbox`
+- [ ] write benchmarks for CC
+
+## timing
 - [ ] integrate [`airspeed-velocity`](https://asv.readthedocs.io/en/stable/index.html)
   - example with [`numpy`](https://pv.github.io/numpy-bench/)
   - more involved example with [`astropy`](https://www.astropy.org/astropy-benchmarks/)
+  - we need some pure running benchmarks (without APFEL, caching and everything) for the timing
 
 # Docs
 
