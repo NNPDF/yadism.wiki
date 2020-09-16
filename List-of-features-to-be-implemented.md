@@ -7,7 +7,7 @@
   - [x] DampingFONLL
   - [ ] MaxNfPdf
 - [x] F2total
-- [ ] charged current (W+/-)
+- [x] charged current (W+/-)
 - [ ] Heavy Quark Mass Scheme (Pole, MSbar)
 - [ ] QED corrections (electroweak) - see https://github.com/N3PDF/yadism/issues/74
   - do we?
