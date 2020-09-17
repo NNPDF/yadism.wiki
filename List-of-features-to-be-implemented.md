@@ -8,7 +8,7 @@
   - [ ] MaxNfPdf
 - [x] F2total
 - [x] charged current (W+/-)
-- [ ] Heavy Quark Mass Scheme (Pole, MSbar)
+- [ ] Heavy Quark Mass Scheme (Pole, MSbar) (Maybe take a glimpse at [arXiv:2009.07763](https://arxiv.org/abs/2009.07763)
 - [ ] QED corrections (electroweak) - see https://github.com/N3PDF/yadism/issues/74
   - do we?
   - if yes: speak with Christopher
