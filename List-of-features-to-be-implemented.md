@@ -8,14 +8,11 @@
   - [ ] MaxNfPdf
 - [x] F2total
 - [x] charged current (W+/-)
-- [ ] Heavy Quark Mass Scheme (Pole, MSbar) (Maybe take a glimpse at [arXiv:2009.07763](https://arxiv.org/abs/2009.07763)
+- [ ] Heavy Quark Mass Scheme (Pole, MSbar) (Maybe take a glimpse at [arXiv:2009.07763](https://arxiv.org/abs/2009.07763))
 - [ ] Intrinsic Charm
-- [ ] sigma level
-  - maybe related to sigma (full cross section) rather than structure functions
-  - Z propagator corrections
-  - projectile
-  - target
+- [ ] sigma
   - maybe add `sigma_red = F_2 -y^2/(1+(1-y)^2) F_L` as this is (I think) done by experimentalists (see https://arxiv.org/abs/1603.09628 or https://arxiv.org/abs/1804.01019)
+  - remember that NC and CC have weights on two different levels (NC are already accounted in SF, CC not)
 - [ ] polarization
 
 ## to be understood
