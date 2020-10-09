@@ -13,7 +13,7 @@
 - [ ] sigma
   - maybe add `sigma_red = F_2 -y^2/(1+(1-y)^2) F_L` as this is (I think) done by experimentalists (see https://arxiv.org/abs/1603.09628 or https://arxiv.org/abs/1804.01019)
   - remember that NC and CC have weights on two different levels (NC are already accounted in SF, CC not)
-- [ ] polarization
+- [ ] polarized structure functions (?)
 
 ## to be understood
 from the theory dictionary:
