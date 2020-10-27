@@ -10,3 +10,5 @@ c      else
 c         as(1) = a_QCD(mu2as)
 c      endif
 ```
+
+*SOLUTION:* just use the second statement **always**
