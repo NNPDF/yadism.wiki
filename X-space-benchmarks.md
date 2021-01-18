@@ -54,8 +54,8 @@ def not matching: in xspace "light" = u + d + s
 
 | CC | ToyLHAPDF | sbaronly | note |
 |----|-----------|----------|------|
-| F2total| okay | **NO** | charm < total |
-| F2light| okay | **NO** | |
+| F2total| **NO** | **NO** | charm < total |
+| F2light| **NO** | **NO** | |
 | F2charm| **NO** | **NO** | |
 | FLcharm| **NO** | **NO** | |
 | F3charm| **NO** | **NO** | |
