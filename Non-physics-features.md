@@ -12,7 +12,7 @@
 
 # Docs
 
-- [ ] include tutorials with [`nbsphinx`](https://nbsphinx.readthedocs.io/)
+- [x] include tutorials with [`nbsphinx`](https://nbsphinx.readthedocs.io/)
 
 #### Move to `md`
 
