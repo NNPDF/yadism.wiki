@@ -1,8 +1,8 @@
 # Benchmarks
 
-- [ ] fix & improve `navigator`
-- [ ] upgrade benchmark for not rerunning APFEL each and every time with `sandbox`
-- [ ] write benchmarks for CC
+- [x] fix & improve `navigator`
+- [x] upgrade benchmark for not rerunning APFEL each and every time with `sandbox`
+- [x] write benchmarks for CC
 
 ## timing
 - [ ] integrate [`airspeed-velocity`](https://asv.readthedocs.io/en/stable/index.html)
