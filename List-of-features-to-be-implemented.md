@@ -17,7 +17,10 @@
 
 ## to be understood
 from the theory dictionary:
-- `global_nx`
+- ~~`global_nx`~~
+  - useless: it's probably the number of points in the xgrid when it's not the standard (default: 0)
+  - used only for few theories annotated with "LOW PRECISION NNPDF3.1 NNLO central"
+  - available in yadism specifying your own interpolation grid
 - `EScaleVar`
   - probably: `ExcludeScaleVariations`
 
