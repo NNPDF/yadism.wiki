@@ -5,7 +5,7 @@
 - [x] FNS
   - [x] go beyond 3 flavours
   - [x] DampingFONLL
-  - [ ] MaxNfPdf
+  - [x] MaxNfPdf
 - [x] F2total
 - [x] charged current (W+/-)
 - [ ] Heavy Quark Mass Scheme (Pole, MSbar) (Maybe take a glimpse at [arXiv:2009.07763](https://arxiv.org/abs/2009.07763))
