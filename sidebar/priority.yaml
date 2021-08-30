@@ -3,8 +3,8 @@ _: 100000
 # Some common files to be sorted before
 Home.md: 1000
 ToDo.md: 900
-List-of-features-to-be-implemented.md: 800
-Non-physics-features.md: 799
+Non-physics-features.md: 800
 Docs.md: 700
+Future-development.md: 600
 # Subfolders priority
 resources: 100
